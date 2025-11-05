@@ -1,0 +1,562 @@
+*{
+    margin:0;
+    padding:0;
+    overflow-x: hidden;
+    user-select: none;
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;  /*Edge*/
+}
+.site-slide1{
+    width:100vw;
+    height:460vh;
+    background: linear-gradient(
+            to bottom,
+            #13a1dd , 
+            #e95c05be, 
+            #13a1dd);
+    position:relative;
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+    padding-bottom:80px;
+    z-index: 0;
+}
+.site-slide1::after{
+    content:"";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(91, 91, 91, 0.274); /* كحل شفاف */
+    backdrop-filter: blur(7px); 
+    z-index: -1;
+}
+
+.nav1{
+    position: absolute;
+    z-index: 10;
+    top:0;
+    margin-top: 7px;
+    /* background-color: aliceblue; */
+    width:49%;
+    height:5vh;
+}
+.nav1 ul{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav1 ul li{
+    list-style: none;
+}
+.nav1 ul li a{
+    text-decoration:none;
+    color: azure;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+    font-weight: 600;
+    text-transform:uppercase;
+    font-family: "Geist", sans-serif;
+    letter-spacing:1px;
+    font-size:13.6px;
+}
+.nav1 ul li:hover{
+    transform: scale(1.03);
+    transition: 0.08s;
+}
+
+/* slide1 */
+
+.slide1{
+    overflow: hidden;
+    margin-top: 40px;
+    margin-right: 16px;
+    position: absolute;
+    width:86vw;
+    height:90%;
+    border:azure;
+    border-radius:18px;
+    border:#ffffff93 1px solid;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+.bg{
+    width:100%;
+    height:599px;
+    background-image: url("../images/acceuil/c.jpg");
+    background-position: center;
+    background-size: 100% 140%;
+    background-repeat: no-repeat;
+    border-bottom: 1px double azure;
+    /* border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px; */
+    filter: brightness(97%);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.left-side{
+    width:45%;
+    height:100%;
+    background: rgba(104, 148, 166, 0.162); /* لون شفاف مثل الزجاج */
+    backdrop-filter: blur(10px);          /* الضبابية */
+    -webkit-backdrop-filter: blur(10px);  /
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    /* background-color: #4EAEF7; */
+    width: 100%;
+    height: 300px;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    margin-top:200px;
+}
+.big-title{
+    /* background-color:aqua; */
+    overflow: visible;
+    color: whitesmoke;
+    width:100%;
+    height: 200px;
+    margin-right:19px;
+    line-height: 4rem;
+    font-family: "Tangerine", cursive;
+    font-size: 5rem;
+    font-weight: 900;
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+}
+.small-title{
+    /* background-color: aquamarine; */
+    margin-top:-56px;
+    font-family: "Averia Libre", system-ui;
+    color: whitesmoke;
+    width:80%;
+    text-align: center;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.514);
+}
+/* slide2 */
+.slide2{
+    width:100%;
+    height:680px;
+    border-bottom: 1px double azure;
+    background-color: #13a0ddb0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.titre{
+    width: 100%;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p-titre{
+    color: whitesmoke;
+    font-family: "Tangerine", cursive;
+    font-size: 6rem;
+    font-weight: 900;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+}
+.phrases{
+    /* background-color: #01688ecb; */
+    display: flex;
+    justify-content: space-between;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: aliceblue;
+}
+.phrase1{
+    width:30%;
+    margin-left: 80px;
+    text-align: justify;
+}
+.phrase2{
+    width:30%;
+    margin-right: 80px;
+    text-align: justify;
+}
+.imgs{
+    position: absolute;
+    bottom: 0;
+    /* background-color: aliceblue; */
+    width: 95%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+.im{
+    height: 70%;
+    width: 40%;
+    background-color: #4EAEF7;
+    box-shadow: 3px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.im:hover{
+    transform: scale(1.03);
+    transition: 0.08s;
+}
+.img3{
+    height:79%;
+}
+.img2, .img4{
+    height:69%;
+    width: 40%;
+}
+.img1, .img5{
+    height: 59%;
+    width: 30%;
+}
+.img1{
+    margin-left: 10px;
+    background-image: url("../images/acceuil/img3.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.img2{
+    background-image: url("../images/acceuil/img1.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.img3{
+    background-image: url("../images/acceuil/bggg4.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.img4{
+    background-image: url("../images/acceuil/img5.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.img5{
+    margin-right: 10px;
+    background-image: url("../images/acceuil/img4.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+/* slide3 */
+
+.slide3 {
+    /* background-color: #1c9dcc; */
+    position: relative;
+    height: 480px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+.big-p{
+    width: 90%;
+    height:200px;
+    margin-top:30px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.p-p-big{
+    /* background-color: #696f71; */
+    color: whitesmoke;
+    font-family: "Tangerine", cursive;
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+}
+.videos{
+    overflow: hidden;
+    width: 70%;
+    height: 100%;
+    background-color: aliceblue;
+    margin-bottom: 70px;
+    border-radius: 10px;
+}
+.video{
+    overflow: visible;
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* slide4 */
+
+.slide4{
+    width:100%;
+    height:890px;
+    padding-bottom: 90px;
+    border-bottom: 1px double azure;
+    background-color: #13a0ddb0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: relative;
+    overflow: visible;
+}
+.prgrf-imag{
+    /* background-color: aliceblue; */
+    width:36%;
+    height: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50px;
+}
+.prgrf{
+    overflow: visible;
+    width:70%;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+    text-align: justify;
+    color: aliceblue;
+    /* text-align: center; */
+}
+.imag{
+    background-color: aquamarine;
+    background-image: url("../images/acceuil/img.jpg");
+    background-position: center 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    width:70%;
+    height: 280px;
+}
+.deux-prgrfs{
+    position: absolute;
+    right:100px; 
+    top:60px;
+    width: 37%;
+    height:220px;
+    /* background-color: aliceblue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* justify-content: space-between; */
+    align-items: center;
+    text-align: justify;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: aliceblue;
+}
+.prgrf1{
+    /* background-color: aqua; */
+    padding:15px;
+    margin-bottom: -9px;
+}
+.prgrf2{
+    /* background-color: rgb(18, 83, 83); */
+    padding:15px;
+}
+.titre-oualidia{
+    /* background-color: beige; */
+    overflow: visible;
+    position: absolute;
+    right:50px;
+    height: auto;
+    top:400px;
+    /* width:300px; */
+    font-family: "Tangerine", cursive;
+    font-size: 13rem;
+    font-weight: 700;
+    color: whitesmoke;
+    text-transform: capitalize;
+    text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.514);
+}
+.phrs{
+    margin-right: 40px;
+    width: 20%;
+
+}
+.p-phrs{
+    text-align: center;
+    text-transform: capitalize;
+    font-family: "Tangerine", cursive;
+    font-weight: 300;
+    font-size: 2rem;
+    color: aliceblue;
+    text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.514);
+}
+.photos{
+    width: 100%;
+    height:370px;
+    position: absolute;
+    bottom: 7px;
+    /* background-color: aquamarine; */
+    display: flex;
+    justify-content: flex-end;
+    gap:5px;
+    align-items: center;
+    margin-right:5px;
+    overflow: visible;
+}
+.f{
+    width:17%;
+    height:100%;
+    box-shadow: 3px 7px 7px rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+}
+.f:hover{
+    transform: scale(1.03);
+    transition: 0.08s;
+}
+.photo1{
+    background-image: url("../images/acceuil/im6.jpg");
+    background-position: right center;
+    background-size: cover;
+    height:70%;
+}
+.photo2{
+    background-image: url("../images/acceuil/im5.jpg");
+    background-position: left center;
+    background-size: cover;
+    height:80%;
+}
+.photo3{
+    background-image: url("../images/acceuil/im2.jpg");
+    background-position: center;
+    background-size: cover;
+    height:90%;
+}
+.photo4{
+    background-image: url("../images/acceuil/im3.jpg");
+    background-position: 40% center;
+    background-size: cover;
+    margin-right: 10px;
+   
+}
+/* footer */
+
+footer{
+    height: 46vh;
+    width: 100%;
+    background-color: #052836;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.details{
+    height: 60%;
+    width: 90%;
+    padding-top:50px;
+    /* background-color: rgba(0, 0, 0, 0.685); */
+    color:#e9eff1;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.icones{
+    /* background-color: #9aacb4; */
+    width: 200px;
+    padding: 15px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon2{
+    margin-left: 9px;
+    margin-right: 9px;
+}
+.detail1{
+    margin-left: 5px;
+    height:auto;
+}
+.m1{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-left: 40px;
+}
+.num{
+    margin-top: 17px;
+    margin-bottom:5px;
+}
+
+.sous-titres1{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.sous-titres1 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.p-detail1{
+    text-align: center;
+}
+.sous-titres2{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.detail4{
+    margin-right: 17px;
+}
+.p-detail4{
+    /* background-color: #291876; */
+}
+.sous-titres4{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres4 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+hr{
+    width: 87%;
+    margin-left: 20px;
+    margin-top:20px;
+}
+.end-footer{
+    width: 87%;
+    margin-left: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    color: aliceblue;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}

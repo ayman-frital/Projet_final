@@ -1,0 +1,522 @@
+*{
+    margin:0;
+    padding:0;
+    overflow-x: hidden;
+    user-select: none;
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;  /*Edge*/
+}
+.site-slide1{
+    width:100vw;
+    height:425vh;
+    background: linear-gradient(
+            to bottom,
+            #13a1dd 10%, 
+            #e95c05be, 
+            #13a1dd);
+    position:relative;
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+    z-index: 0;
+}
+.site-slide1::after{
+    content:"";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(91, 91, 91, 0.274); /* كحل شفاف */
+    backdrop-filter: blur(7px); 
+    z-index: -1;
+}
+.slide1{
+    overflow: hidden;
+    margin-top: 40px;
+    margin-right: 16px;
+    position: absolute;
+    width:86vw;
+    height:90%;
+    border:azure;
+    border-radius:18px;
+    border:#ffffff93 1px solid;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+.nav1{
+    position: absolute;
+    z-index: 10;
+    top:0;
+    margin-top: 7px;
+    /* background-color: aliceblue; */
+    width:49%;
+    height:5vh;
+}
+.nav1 ul{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav1 ul li{
+    list-style: none;
+}
+.nav1 ul li a{
+    text-decoration:none;
+    color: azure;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+    font-weight: 600;
+    text-transform:uppercase;
+    font-family: "Geist", sans-serif;
+    letter-spacing:1px;
+    font-size:13.6px;
+}
+.nav1 ul li:hover{
+    transform: scale(1.03);
+    transition: 0.08s;
+}
+.p-img{
+    overflow: visible;
+    width:900px;
+    height: 90px;
+    padding: 15px;
+    margin-top: 20px;
+    margin-bottom:60px;
+    /* background-color: rgba(240, 248, 255, 0.16); */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* slide1-1 */
+
+.p-slide1{
+    color: aliceblue;
+    font-family: "Tangerine", cursive;
+    font-weight: 600;
+    font-size: 2.5rem;
+}
+.big-title1{
+    background: rgba(0, 0, 0, 0.05); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    width:50%;
+    height:70px;
+    color: azure;
+    text-transform: uppercase;
+    font-family: "Lilita One", sans-serif;
+    font-size: 2rem;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imges{
+    /* background-color: rgba(27, 153, 111, 0.507); */
+    width:80%;
+    height:400px;
+    gap:30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:40px;
+}
+.im{
+    /* background-color: aliceblue; */
+    width:40%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+}
+.clss1{
+    margin-left: 30px;
+}
+.clss3{
+    margin-right: 30px;
+}
+.all-p-img{
+    text-align: center;
+    overflow: hidden;
+    text-transform: uppercase;
+    color:aliceblue;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 1rem;
+}
+.imgs{
+    /* background-color: aqua; */
+    width:100%;
+    height: 93.9%;
+    border-radius: 10px;
+}
+.img1{
+    background-image: url("../images/Hotel/Picture1.png");
+    background-position: 20% center;
+    background-size: cover;
+    /* background-color: aqua; */
+}
+.img3{
+    /* background-color: rgba(173, 193, 131, 0.42); */
+    background-image: url("../images/bg1.webp");
+    background-position: center bottom;
+    background-size: cover;
+}
+.img2{
+    /* background-color: rgba(18, 68, 73, 0.42); */
+    background-image: url("../images/khf.webp");
+    background-position:  0% center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+/* slide1-2 */
+ 
+.title2{
+    background-color:rgba(127, 255, 212, 0.333) ;
+    background: rgba(0, 0, 0, 0.05); /* أبيض شفاف */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    width:50%;
+    height:70px;
+    text-transform: uppercase;
+    color: azure;
+    font-family: "Lilita One", sans-serif;
+    font-size: 2rem;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.slide1-2{
+    /* background-color: aliceblue; */
+    width:86%;
+    height: 520px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1.5fr 2fr;
+    gap:10px;
+    margin-bottom:40px;
+}
+.img2-n2{
+    border-radius: 10px;
+}
+.img2-1{
+    background-image: url("../images/Hotel/auberg-6.webp");
+    background-position: right center;
+    background-size: cover;
+    margin-top: 9px;
+    margin-left: 9px;
+}
+.img2-2{
+    background-image: url("../images/Hotel/a1.jpg");
+    background-position: center;
+    background-size: cover;
+    margin-top: 9px;
+}
+.img2-3{
+    background-image: url("../images/Hotel/ouali_mobile.webp");
+    background-position: right center;
+    background-size: cover;
+    grid-row: 1 / span 2; 
+    grid-column: 3 / 4;
+    margin-bottom: 9px;
+    margin-top: 9px;
+    margin-right: 9px;
+}
+.img2-4{
+    background-image: url("../images/Hotel/hotel-2.jpg");
+    background-position: center;
+    background-size: cover;
+    margin-left: 9px;
+    margin-bottom: 9px;
+    grid-column: 1/3;
+}
+
+
+/* slide1-3 */
+
+.title3{
+    background: rgba(0, 0, 0, 0.05); /* أبيض شفاف */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    width:50%;
+    height:70px;
+    text-transform: uppercase;
+    color: azure;
+    font-family: "Lilita One", sans-serif;
+    font-size: 2rem;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.slide1-3{
+    /* background-color: aliceblue; */
+    width:80%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:19px;
+    margin-bottom:40px;
+}
+.img3-n3{
+    width:30%;
+}
+.height-img{
+    height:85%;
+    width: 28%;
+}
+.img3-1{
+    background-image: url("../images/images-a-propos/caption\ \(9\).jpg");
+    background-position: 40% center;
+    background-size: cover;
+    margin-left:40px;
+    clip-path: polygon(0 0, 87% 13%, 87% 87%, 0% 100%);
+    transform: rotate(180deg);
+}
+.img3-2{
+    background-image: url("../images/Hotel/14-3.jpg");
+    background-position: center top;
+    background-size: cover;
+    height:90%;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.4);
+}
+.img3-3{
+    background-image: url("../images/Hotel/Oualidia-Restaurant.jpg");
+    background-position: center top;
+    background-size: cover;
+    margin-right:40px;
+    clip-path: polygon(0 0, 87% 13%, 87% 87%, 0% 100%);
+}
+
+/* slide1-4 */
+
+.title4{
+   background: rgba(0, 0, 0, 0.05); /* أبيض شفاف */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    width:50%;
+    height:70px;
+    color: azure;
+    text-transform: uppercase;
+    font-family: "Lilita One", sans-serif;
+    font-size: 2rem;
+    border-radius: 10px;
+    margin-bottom: 70px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.slide1-4{
+    width:100%;
+    height: 340px;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 17px;
+}
+.div-class{
+    width:30%;
+    height:91.9%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.div1{
+    margin-left: 20px;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.div2{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.div3{
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.div4{
+    margin-right: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.prgf{
+    /* background-color: rgba(127, 255, 212, 0.489); */
+    text-align: center;
+    width:100%;
+    height:28px;
+    text-transform: uppercase;
+    color:rgb(10, 48, 82);
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 1rem;
+}
+.prgrf2{
+    padding-top:10px;
+}
+.cir{
+    background-color: rgba(24, 14, 1, 0.418);
+    width:90.9%;
+    height:73%;
+    clip-path: circle(50% at 50% 50%);
+}
+.cercle1{
+    margin-top: 40px;
+    background-image: url("../images/Hotel/surf1.jpg");
+    background-position: 20% bottom;
+    background-size: cover;
+}
+.cercle2{
+    margin-bottom: 40px;
+    background-image: url("../images/back-ground.jpeg");
+    background-position: 0% bottom;
+    background-size: cover;
+}
+.cercle3{
+    margin-top: 40px;
+    background-image: url("../images/Hotel/peche2.jpg");
+    background-position: 0% 70%;
+    background-size: cover;
+}
+.cercle4{
+    margin-bottom: 40px;
+    background-image: url("../images/Hotel/paddle.jpg");
+    background-position: 30% bottom;
+    background-size: cover;
+}
+footer{
+    height: 46vh;
+    width: 100%;
+    background-color: #052836;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.details{
+    height: 60%;
+    width: 90%;
+    padding-top:50px;
+    /* background-color: rgba(0, 0, 0, 0.685); */
+    color:#e9eff1;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.icones{
+    /* background-color: #9aacb4; */
+    width: 200px;
+    padding: 15px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon2{
+    margin-left: 9px;
+    margin-right: 9px;
+}
+.detail1{
+    margin-left: 5px;
+    height:auto;
+}
+.m1{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-left: 40px;
+}
+.num{
+    margin-top: 17px;
+    margin-bottom:5px;
+}
+
+.sous-titres1{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.sous-titres1 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.p-detail1{
+    text-align: center;
+}
+.sous-titres2{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.detail4{
+    margin-right: 17px;
+}
+.p-detail4{
+    /* background-color: #291876; */
+}
+.sous-titres4{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres4 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+hr{
+    width: 87%;
+    margin-left: 20px;
+    margin-top:20px;
+}
+.end-footer{
+    width: 87%;
+    margin-left: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    color: aliceblue;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}

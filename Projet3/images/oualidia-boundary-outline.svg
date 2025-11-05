@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <!-- dark gradient background like the example -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1b23"/>
+      <stop offset="60%" stop-color="#0e2730"/>
+      <stop offset="100%" stop-color="#0a1720"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <!-- Oualidia boundary outline (approximate path from your red line); stroke matches example: bright, clean -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="
+      M 980 320
+      L 930 330
+      L 885 350
+      L 855 380
+      L 820 395
+      L 790 425
+      L 760 445
+      L 730 470
+      L 700 495
+      L 685 520
+      L 680 545
+      L 690 575
+      L 715 605
+      L 750 640
+      L 785 660
+      L 825 675
+      L 870 690
+      L 905 700
+      L 945 705
+      L 985 705
+      L 1030 700
+      L 1060 690
+      L 1090 675
+      L 1115 650
+      L 1140 620
+      L 1160 590
+      L 1175 560
+      L 1185 525
+      L 1188 490
+      L 1180 460
+      L 1160 430
+      L 1130 405
+      L 1095 385
+      L 1055 370
+      L 1015 325
+      Z" />
+  </g>
+</svg>

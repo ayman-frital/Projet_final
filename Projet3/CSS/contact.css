@@ -1,0 +1,411 @@
+*{
+    margin:0;
+    padding:0;
+    overflow-x: hidden;
+    user-select: none;
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;  /*Edge*/
+}
+.site-slide1{
+    width:100vw;
+    height:360vh;
+    background: linear-gradient(
+            to bottom,
+            #13a1dd -6%, 
+            #e95c05be, 
+            #13a1dd);
+    position:relative;
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+    z-index: 0;
+}
+.site-slide1::after{
+    content:"";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(91, 91, 91, 0.274); /* كحل شفاف */
+    backdrop-filter: blur(7px); 
+    z-index: -1;
+}
+.all-sections{
+    overflow: hidden;
+    margin-top: 40px;
+    margin-right: 16px;
+    position: absolute;
+    width:86vw;
+    height:70%;
+    border:azure;
+    border-radius:18px;
+    border:#ffffff93 1px solid;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+.nav1{
+    position: absolute;
+    z-index: 10;
+    top:0;
+    margin-top: 7px;
+    /* background-color: aliceblue; */
+    width:49%;
+    height:5vh;
+}
+.nav1 ul{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav1 ul li{
+    list-style: none;
+}
+.nav1 ul li a{
+    text-decoration:none;
+    color: azure;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.514);
+    font-weight: 600;
+    text-transform:uppercase;
+    font-family: "Geist", sans-serif;
+    letter-spacing:1px;
+    font-size:13.6px;
+}
+.nav1 ul li:hover{
+    transform: scale(1.03);
+    transition: 0.08s;
+}
+/* section1 */
+
+.section1{
+    position: relative;
+    height: 260px;
+    width: 100%;
+    background-image: url("../images/acceuil/Picture3.jpg");
+    background-position: center;
+    background-size: 100% 140%;
+    background-repeat: no-repeat;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section1::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+    backdrop-filter: blur(5px);
+    z-index: -1;
+}
+.contact{
+    /* background-color: aliceblue; */
+    z-index: 10;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.p-contact{
+    font-family: "Tangerine", cursive;
+    font-size: 8rem;
+    font-weight: 900;
+    color: aliceblue;
+    padding-top: 30px;
+}
+.p-prgrf{
+    margin-top: -20px;
+    width: 60%;
+    text-align: center;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: aliceblue;
+    text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.514);
+}
+
+/* section 2 */
+.section2{
+    width: 100%;
+    height: 270px;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+    gap: 20px;
+}
+.div1, .div2, .div3{
+    width: 25%;
+    height: 160px;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+.div1{
+    gap: 8.8px;
+}
+.div2{
+    gap: 15px;
+}
+.div3{
+    gap: 11px;
+}
+.p1{
+    font-family: "Averia Libre", system-ui;
+    font-weight: 400;
+    font-size: 1rem;
+    text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.514);
+    color: aliceblue;
+}
+.p2{
+    text-align: center;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: aliceblue;
+}
+.im1{
+    margin-bottom:15px;
+}
+.im2{
+    margin-bottom: 10px;
+}
+.im3{
+    margin-bottom: 4px;
+}
+.l{
+    width: 70%;
+}
+
+/* slide3 */
+.section3{
+    width: 100%;
+    height: 680px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: visible;
+}
+.big-title{
+    font-family: "Averia Libre", system-ui;
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: capitalize;
+    color: aliceblue;
+    overflow: visible;
+}
+fieldset{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    overflow: visible;
+}
+.grp{
+    position: relative;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    margin-bottom: 20px;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 0.9rem;
+}
+.grp img{
+    position: absolute;
+    left: 200px;
+}
+.nom{
+    margin-top: 40px;
+}
+.messg{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+    margin-bottom: 0;
+    align-items: flex-start;
+    color: aliceblue;
+}
+.messg label, .messg textarea{
+    margin-left: 186px;
+}
+.messg label{
+    overflow: visible;
+    padding-top: 10px;
+}
+input, textarea{
+    width: 60%;
+    height: 90%;
+    border-radius: 10px;
+    display: flex;
+    padding-left: 60px;
+    background-color: #ffffffb4;
+    border: 1px solid white;
+}
+.btn{
+    margin-left: 185px;
+    margin-bottom: 20px;
+}
+.btn button{
+    padding: 13px;
+    width: 20%;
+    border-radius: 10px;
+    background-color: #ffffffb4;
+    /* color: aliceblue; */
+    border: 1px solid white;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-size: 1rem;
+}
+
+/* section4 */
+.section4{
+    width: 100%;
+    height: 40%;
+    margin-top: -3px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.titre{
+    font-family: "Averia Libre", system-ui;
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: capitalize;
+    color: aliceblue;
+    margin-top: 20px;
+}
+/* footer */
+footer{
+    position: absolute;
+    bottom: 0;
+    height: 46vh;
+    width: 100%;
+    background-color: #052836;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.details{
+    height: 60%;
+    width: 90%;
+    padding-top:50px;
+    /* background-color: rgba(0, 0, 0, 0.685); */
+    color:#e9eff1;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.icones{
+    /* background-color: #9aacb4; */
+    width: 200px;
+    padding: 15px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon2{
+    margin-left: 9px;
+    margin-right: 9px;
+}
+.detail1{
+    margin-left: 5px;
+    height:auto;
+}
+.m1{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-left: 40px;
+}
+.num{
+    margin-top: 17px;
+    margin-bottom:5px;
+}
+
+.sous-titres1{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.sous-titres1 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.p-detail1{
+    text-align: center;
+}
+.sous-titres2{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres3 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+.detail4{
+    margin-right: 17px;
+}
+.p-detail4{
+    /* background-color: #291876; */
+}
+.sous-titres4{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.sous-titres4 a{
+    text-decoration: none;
+    color:aliceblue;
+}
+hr{
+    width: 87%;
+    margin-left: 20px;
+    margin-top:20px;
+}
+.end-footer{
+    width: 87%;
+    margin-left: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    color: aliceblue;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
